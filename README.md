@@ -35,7 +35,7 @@ gnome-extensions enable wifi-gen-badge@ponez.github.io
 
 ## Compatibility
 
-GNOME Shell 45 to 50. It hooks into the shell's network indicator internals, so a future GNOME release can break it.
+GNOME Shell 45 to 51. It hooks into the shell's network indicator internals, so a future GNOME release can break it.
 
 ## License
 
